@@ -6,112 +6,94 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 public class RegisterPage {
-	
-	 public RegisterPage(WebDriver driver) {
-			PageFactory.initElements(driver,this);
-			
-		}
 
-	//find elements by FindBy annotation
-			@FindBy(id ="customer.firstName")
-			private WebElement FirstNameEdit;
-			
-			@FindBy(id ="customer.lastName")
-			private WebElement LastNameEdit;
-			
-			@FindBy(id ="customer.address.street")
-			private WebElement AddressEdit1;
+	public RegisterPage(WebDriver driver) {
+		PageFactory.initElements(driver, this);
 
-			@FindBy(id ="customer.address.city")
-			private WebElement CityEdit;
-			
+	}
 
-			@FindBy(id ="customer.address.state")
-			private WebElement StateEdit;
-			
+	@FindBy(id = "customer.firstName")
+	private WebElement FirstNameEdit;
 
-			@FindBy(id ="customer.address.zipCode")
-			private WebElement ZipcodeEdit;
-			
+	@FindBy(id = "customer.lastName")
+	private WebElement LastNameEdit;
 
-			@FindBy(id ="customer.phoneNumber")
-			private WebElement PhoneNumEdit;
-			
+	@FindBy(id = "customer.address.street")
+	private WebElement AddressEdit1;
 
-			@FindBy(id ="customer.ssn")
-			private WebElement SSNEdit;
+	@FindBy(id = "customer.address.city")
+	private WebElement CityEdit;
 
-			@FindBy(id ="customer.username")
-			private WebElement UserNameEdit;
-			
+	@FindBy(id = "customer.address.state")
+	private WebElement StateEdit;
 
-			@FindBy(id ="customer.password")
-			private WebElement PasswordEdit;
-			
-			@FindBy(id ="repeatedPassword")
-			private WebElement ConfirmPasswordEdit;
-			
-			
-			
-			@FindBy(xpath ="//input[@value='Register']")
-			private WebElement RegisterBtn;
+	@FindBy(id = "customer.address.zipCode")
+	private WebElement ZipcodeEdit;
 
-			public WebElement getRegisterBtn() {
-				return RegisterBtn;
-			}
+	@FindBy(id = "customer.phoneNumber")
+	private WebElement PhoneNumEdit;
 
-			public WebElement getFirstNameEdit() {
-				return FirstNameEdit;
-			}
+	@FindBy(id = "customer.ssn")
+	private WebElement SSNEdit;
 
-			public WebElement getLastNameEdit() {
-				return LastNameEdit;
-			}
+	@FindBy(id = "customer.username")
+	private WebElement UserNameEdit;
 
-			public WebElement getAddressEdit1() {
-				return AddressEdit1;
-			}
+	@FindBy(id = "customer.password")
+	private WebElement PasswordEdit;
 
-			public WebElement getCityEdit() {
-				return CityEdit;
-			}
+	@FindBy(id = "repeatedPassword")
+	private WebElement ConfirmPasswordEdit;
 
-			public WebElement getStateEdit() {
-				return StateEdit;
-			}
+	@FindBy(xpath = "//input[@value='Register']")
+	private WebElement RegisterBtn;
 
-			public WebElement getZipcodeEdit() {
-				return ZipcodeEdit;
-			}
+	public WebElement getRegisterBtn() {
+		return RegisterBtn;
+	}
 
-			public WebElement getPhoneNumEdit() {
-				return PhoneNumEdit;
-			}
+	public WebElement getFirstNameEdit() {
+		return FirstNameEdit;
+	}
 
-			public WebElement getSSNEdit() {
-				return SSNEdit;
-			}
+	public WebElement getLastNameEdit() {
+		return LastNameEdit;
+	}
 
-			public WebElement getUserNameEdit() {
-				return UserNameEdit;
-			}
+	public WebElement getAddressEdit1() {
+		return AddressEdit1;
+	}
 
-			public WebElement getPasswordEdit() {
-				return PasswordEdit;
-			}
+	public WebElement getCityEdit() {
+		return CityEdit;
+	}
 
-			public WebElement getConfirmPasswordEdit() {
-				return ConfirmPasswordEdit;
-			}
+	public WebElement getStateEdit() {
+		return StateEdit;
+	}
 
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
+	public WebElement getZipcodeEdit() {
+		return ZipcodeEdit;
+	}
+
+	public WebElement getPhoneNumEdit() {
+		return PhoneNumEdit;
+	}
+
+	public WebElement getSSNEdit() {
+		return SSNEdit;
+	}
+
+	public WebElement getUserNameEdit() {
+		return UserNameEdit;
+	}
+
+	public WebElement getPasswordEdit() {
+		return PasswordEdit;
+	}
+
+	public WebElement getConfirmPasswordEdit() {
+		return ConfirmPasswordEdit;
+	}
+
 }

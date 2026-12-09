@@ -6,14 +6,14 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 public class HomePage {
-	
+
 	public HomePage(WebDriver driver) {
 		PageFactory.initElements(driver, this);
 	}
 
-	@FindBy(xpath= "//h1[contains(text(),'Accounts Overview')]")
+	@FindBy(xpath = "//h1[contains(text(),'Accounts Overview')]")
 	private WebElement VerifyLogin;
-	
+
 	@FindBy(xpath = "//h1[contains(text(),'Welcome')]")
 	private WebElement RegisterMsg;
 
@@ -28,8 +28,5 @@ public class HomePage {
 	public void setVerifyLogin(WebElement verifyLogin) {
 		VerifyLogin = verifyLogin;
 	}
-
-	
-	
 
 }
