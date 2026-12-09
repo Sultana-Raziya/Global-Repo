@@ -93,6 +93,6 @@ public class RegistrationTest {
 				Reporter.log(RegisterMsg, true);
 			}
 		  
-		  
+		  DriverUtility.getDriver().quit();
 	}
 }
