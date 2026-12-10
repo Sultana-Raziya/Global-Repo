@@ -46,6 +46,8 @@ public class InvalidLoginTest {
 			Assert.assertTrue(false, "Not verified");
 			Reporter.log(Errormessage, true);
 		}
+		DriverUtility.getDriver().quit();
 	}
+
 
 }
